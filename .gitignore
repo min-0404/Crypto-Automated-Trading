@@ -1,0 +1,14 @@
+# 환경변수 및 인증 파일
+.env
+kakao_token.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
